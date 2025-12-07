@@ -1,0 +1,56 @@
+[
+  {
+    "productId": 1,
+    "productName": "Veg Rolls",
+    "description": "Good for vegetarians",
+    "Stock": true
+  },
+  {
+    "productId": 2,
+    "productName": "Chicken manchuria",
+    "description": "Preferred by Non Vegetarians",
+    "Stock": true
+  },
+  {
+    "productId": 4,
+    "productName": "Paneer Tikka",
+    "description": "Spicy and delicious",
+    "Stock": true
+  },
+  {
+    "productId": 5,
+    "productName": "French Fries",
+    "description": "Crispy and tasty",
+    "Stock": true
+  },
+  {
+    "productId": 6,
+    "productName": "Pizza",
+    "description": "Loved by everyone",
+    "Stock": true
+  },
+  {
+    "productId": 7,
+    "productName": "Pasta",
+    "description": "Italian delicacy",
+    "Stock": true
+  },
+  {
+    "productId": 8,
+    "productName": "Burger",
+    "description": "Best served with cheese",
+    "Stock": true
+  },
+  {
+    "productId": 9,
+    "productName": "Fried Rice",
+    "description": "Popular Chinese dish",
+    "Stock": false
+  },
+  {
+    "productId": 10,
+    "productName": "Spring Rolls",
+    "description": "Popular as snacks",
+    "Stock": true
+  }
+]
